@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .animation-delay-200 {
+    animation-delay: 0.2s;
+  }
+  .animation-delay-400 {
+    animation-delay: 0.4s;
+  }
+}
+
+    #react-select-1-input,
+    #react-select-2-input,
+    #react-select-3-input,
+    #react-select-7-input,
+    #react-select-6-input,
+    #react-select-5-input,
+    #react-select-4-input,
+    #react-select-8-input,
+    #react-select-9-input  {
+    /* Reset styles from form plugin */
+    @apply appearance-none bg-white focus:ring-0;
+    /* Add your custom styles */
+    /* For example: */
+    @apply rounded-t-[8px] h-8 text-[16px] border-0 outline outline-0 focus:outline-0;
+  }
+
+#react-select-2-input {
+  /* Reset styles from form plugin */
+  @apply appearance-none bg-white focus:ring-0;
+  /* Add your custom styles */
+  /* For example: */
+  @apply rounded-t-[8px] h-8 text-[16px] border-0 outline outline-0 focus:outline-0;
+}
+
+.multiSelect input[type="text"] {
+  /* Reset styles from form plugin */
+  @apply appearance-none bg-white focus:ring-0;
+  /* Add your custom styles */
+  /* For example: */
+  @apply rounded-t-[8px] h-8 text-[16px] border-0 outline outline-0 focus:outline-0;
+}
+
+
+.css-13cymwt-control {
+  @apply rounded-[8px] min-h-[44px] !important
+}
+
+.css-1abcu6c-ValueContainer2 {
+  @apply flex flex-row !important
+}
+
+
+.search-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  overflow-y: auto
+}
+
+.checkbox {
+  display: flex !important;
+  border-radius: 2px;
+  border: 1px solid blue !important;
+}
+
+.option {
+  height: 40px !important;
+  display : flex;
+  align-items: center;
+  z-index: 1000 !important;
+}
+
+.chip {
+  margin-bottom: 0px !important;
+  width: fit-content !important
+}
+
+.circle {
+  @apply w-[5px] h-[5px] mx-[1px] bg-gray-950 rounded-full;
+}
+
+.buttonBuildInve {
+  @apply py-1 px-2 md:py-[12px] md:px-[16px] bg-tints-200 border-[1px] h-full md:h-[39px] rounded-[8px] w-fit text-[10px] whitespace-nowrap md:text-[12.8px] leading-[15.36px] text-neutralDark-200;
+}
+
+.inputStyle:focus ~ .input-text,
+.inputStyle:not(:placeholder-shown) ~ .input-text{
+  @apply text-blue-700 transform -translate-y-[22px] -translate-x-[23px] xl:-translate-x-[17px] scale-[.75]  xl:scale-[.85] rounded-[8px] bg-white px-2 z-[1];
+}
+
+.inputStyle1:focus ~ .input-text,
+.inputStyle1:not(:placeholder-shown) ~ .input-text{
+  @apply text-blue-700 transform -translate-y-[22px] -translate-x-[33px] xl:-translate-x-[23px] scale-[.75] xl:scale-[.85] rounded-[8px] bg-white px-2 z-[1];
+}
+
+.inputStyle2:focus ~ .input-text,
+.inputStyle2:not(:placeholder-shown) ~ .input-text{
+  @apply text-blue-700 transform -translate-y-[22px] -translate-x-[39px] xl:-translate-x-[26.5px] scale-[.75]  xl:scale-[.85] rounded-[8px] bg-white px-2 z-[1];
+}
+
+.inputStyle3:focus ~ .input-text,
+.inputStyle3:not(:placeholder-shown) ~ .input-text{
+  @apply text-blue-700 transform -translate-y-[22px] -translate-x-[41px] xl:-translate-x-[28px] scale-[.75] xl:scale-[.85] rounded-[8px] bg-white px-2 z-[1];
+}
+
+.inputStyle4:focus ~ .input-text,
+.inputStyle4:not(:placeholder-shown) ~ .input-text{
+  @apply text-blue-700 transform -translate-y-[22px] -translate-x-[26px] xl:-translate-x-[19px] scale-[.75] xl:scale-[.85] rounded-[8px] bg-white px-2 z-[1];
+}
+
+.inputStyle5:focus ~ .input-text,
+.inputStyle5:not(:placeholder-shown) ~ .input-text{
+  @apply text-blue-700 transform -translate-y-[22px] -translate-x-[29px] xl:-translate-x-[20px] scale-[.75] xl:scale-[.85] rounded-[8px] bg-white px-2 z-[1];
+}
+
+.inputStyle6:focus ~ .input-text,
+.inputStyle6:not(:placeholder-shown) ~ .input-text{
+  @apply text-blue-700 transform -translate-y-[22px] -translate-x-[16px] xl:-translate-x-[12px] scale-[.75] xl:scale-[.85] rounded-[8px] bg-white px-2 z-[1];
+}
+
+.inputStyle7:focus ~ .input-text,
+.inputStyle7:not(:placeholder-shown) ~ .input-text{
+  @apply text-blue-700 transform -translate-y-[22px] -translate-x-[16px] xl:-translate-x-[10px] scale-[.75] xl:scale-[.85] rounded-[8px] bg-white px-2 z-[1];
+}
+
+
+:root {
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+
+  }
+
+  *{
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+  }
+
+
+  ::-webkit-scrollbar-thumb {
+    /* background: #fe0101;  */
+    background: gray !important;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    /* background: #fe0101;  */
+    background: rgb(84, 84, 84) !important;
+  }
+
+  ::-webkit-scrollbar-track {
+    background-color: #f1f1f1 !important; /* Set the color of the scrollbar track */
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+input[type="password"]::-ms-reveal,
+        input[type="password"]::-ms-clear {
+            display: none;
+}
+
+input[type="number"]::-webkit-inner-spin-button{
+  display: none;
+}
+
+
+
+.userAccess::-webkit-scrollbar {
+  width: 3px;
+  /* height: 3px; */
+}
+.formScroll::-webkit-scrollbar {
+  width: 5px;
+  /* height: 3px; */
+}
+
+
+.mapboxgl-ctrl-geocoder .suggestions-wrapper .suggestions {
+  z-index: 1000;
+  background-color: #f9f9f9; /* Change suggestions background color */
+  max-height: 103px; /* Limit height of suggestions box */
+  overflow-y: auto; /* Make suggestions box scrollable */
+}
+.mapboxgl-ctrl-bottom-right{
+  display: none;
+}
+
+.mapboxgl-ctrl .mapboxgl-ctrl-logo{
+  display: none;
+}
+
+.mapboxgl-ctrl-geocoder .suggestions-wrapper .suggestions::-webkit-scrollbar {
+  width: 6px; /* Optional: Adjust scrollbar width */
+}
+
+.mapboxgl-ctrl-geocoder .suggestions-wrapper .suggestions::-webkit-scrollbar-thumb {
+  background: gray !important;
+  border-radius: 5px;
+}
+
+/* Additional styles for scrollbar track, if needed */
+.mapboxgl-ctrl-geocoder .suggestions-wrapper .suggestions::-webkit-scrollbar-track {
+  background: #f1f1f1; /* Change background color of scrollbar track */
+  border-radius: 5px;
+}
+
+
+.yearSelect {
+  background-image: none;
+}
+
+.sweetPopup{
+  width: 400px;
+  /* height : 420px */
+}
+
